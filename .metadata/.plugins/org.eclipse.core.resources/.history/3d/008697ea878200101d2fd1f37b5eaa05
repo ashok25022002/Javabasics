@@ -1,0 +1,22 @@
+
+public class Animal {
+
+	/**
+	 * @param args
+	 */
+	String name;
+	int age;
+	
+void eat(){
+ system.out.println(name + "eating..");
+}
+	void sound() {
+		System.out.println("Animal makes a sound");
+		
+void drinkingwater(){
+	System.out.println("drink water");
+}
+void foodhabits(){
+	System.out.println("Iam veg or non veg");
+}
+	}
